@@ -399,13 +399,27 @@ a{color:#46583F}a:hover{color:#2F3B2B}
       <h2 style="margin: 0 0 12px; font-family: 'DM Sans', sans-serif; font-weight: 500; letter-spacing: -0.5px; font-size: clamp(34px, 5vw, 52px); line-height: 1.1; color: #46583F">Let's talk</h2>
       <p style="margin: 0 0 32px">Leave your name and an email or phone number, and a real person will get back to you. We open soon in Whitefield. This form is for bookings and questions, not emergencies.</p>
       <div style="display: flex; flex-wrap: wrap; gap: 8px 32px; margin: -12px 0 32px; font-weight: 500"><a href="tel:+918951247561">+91 89512 47561</a><a href="mailto:hello@kimaya.life">hello@kimaya.life</a></div>
-      <form action="mailto:hello@kimaya.life?subject=Kimaya%20enquiry" method="post" enctype="text/plain" style="display: flex; flex-direction: column; gap: 18px">
-        <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500">Name<input type="text" name="name" style="padding: 14px 16px; border: 1.5px solid #A8B5A0; border-radius: 12px; font-size: 17px; background: #FFFFFF; font-family: 'DM Sans', sans-serif"></label>
-        <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500">Email<input type="email" name="email" style="padding: 14px 16px; border: 1.5px solid #A8B5A0; border-radius: 12px; font-size: 17px; background: #FFFFFF; font-family: 'DM Sans', sans-serif"></label>
-        <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500">Phone<input type="tel" name="phone" style="padding: 14px 16px; border: 1.5px solid #A8B5A0; border-radius: 12px; font-size: 17px; background: #FFFFFF; font-family: 'DM Sans', sans-serif"></label>
-        <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500">What would you like support with? (optional)<textarea name="support" rows="3" style="padding: 14px 16px; border: 1.5px solid #A8B5A0; border-radius: 12px; font-size: 17px; background: #FFFFFF; font-family: 'DM Sans', sans-serif"></textarea></label>
-        <label style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px"><input type="checkbox" name="consent" style="margin-top: 5px; width: 18px; height: 18px">I agree to be contacted about Kimaya. I have read the <a href="#footer">privacy and consent note</a>.</label>
-        <button type="submit" style="align-self: flex-start; background: #D9A79A; color: #2F3B2B; border: 0; padding: 16px 32px; border-radius: 999px; font-weight: 500; font-size: 18px; font-family: 'DM Sans', sans-serif; cursor: pointer">Send</button>
+      <form id="leadform" action="https://crm.zoho.in/crm/WebToLeadForm" method="POST" accept-charset="UTF-8" novalidate style="display: flex; flex-direction: column; gap: 18px">
+        <input type="hidden" name="xnQsjsdp" value="300cf4d009f1639df53e5e082cc4946c5e646ea86bbb9abd372a394f5716977b">
+        <input type="hidden" name="zc_gad" value="">
+        <input type="hidden" name="xmIwtLD" value="8a1bc620dda2fafe8302993f5af88264ac944c8f6c774caf7417c916b2c98471ebc3865429a7263b3eb2afb0f8bc510f">
+        <input type="hidden" name="actionType" value="TGVhZHM=">
+        <input type="hidden" name="returnURL" value="https://kimaya.life/">
+        <input type="hidden" name="Lead Source" id="f-source" value="Website">
+        <input type="hidden" name="LEADCF6" id="f-medium" value="Organic">
+        <input type="hidden" name="LEADCF19" id="f-utms" value="">
+        <input type="hidden" name="LEADCF18" id="f-utmm" value="">
+        <input type="hidden" name="LEADCF21" id="f-utmc" value="">
+        <input type="hidden" name="LEADCF20" id="f-land" value="">
+        <input type="text" name="aG9uZXlwb3Q" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute; left:-9999px; width:1px; height:1px; opacity:0">
+        <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500">Name<input type="text" name="Last Name" id="f-name" maxlength="80" autocomplete="name" style="padding: 14px 16px; border: 1.5px solid #A8B5A0; border-radius: 12px; font-size: 17px; background: #FFFFFF; font-family: 'DM Sans', sans-serif"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500">Phone<input type="tel" name="Phone" id="f-phone" maxlength="30" autocomplete="tel" style="padding: 14px 16px; border: 1.5px solid #A8B5A0; border-radius: 12px; font-size: 17px; background: #FFFFFF; font-family: 'DM Sans', sans-serif"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500">Email (optional)<input type="email" name="Email" id="f-email" maxlength="100" autocomplete="email" style="padding: 14px 16px; border: 1.5px solid #A8B5A0; border-radius: 12px; font-size: 17px; background: #FFFFFF; font-family: 'DM Sans', sans-serif"></label>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500">What would you like support with? (optional)<textarea name="Description" id="f-note" rows="3" maxlength="500" style="padding: 14px 16px; border: 1.5px solid #A8B5A0; border-radius: 12px; font-size: 17px; background: #FFFFFF; font-family: 'DM Sans', sans-serif"></textarea></label>
+        <label style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px"><input type="checkbox" id="f-consent" style="margin-top: 5px; width: 18px; height: 18px"><span>I agree to be contacted about Kimaya. I have read the <a href="#footer">privacy and consent note</a>.</span></label>
+        <div id="f-msg" role="status" aria-live="polite" style="font-size: 16px; color: #46583F; font-weight: 500"></div>
+        <button type="submit" id="f-btn" style="align-self: flex-start; background: #D9A79A; color: #2F3B2B; border: 0; padding: 16px 32px; border-radius: 999px; font-weight: 500; font-size: 18px; font-family: 'DM Sans', sans-serif; cursor: pointer">Send</button>
+        <p style="margin: 0; font-size: 14px">In crisis? Please call Tele-MANAS on 14416, free and open at all hours.</p>
       </form>
     </div>
   </section>
@@ -472,6 +486,37 @@ render();
 function set(o){nv.classList.toggle('open',o);bg.classList.toggle('open',o);bg.setAttribute('aria-expanded',o?'true':'false');}
 bg.addEventListener('click',function(){set(!nv.classList.contains('open'));});
 nv.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
+})();
+(function(){
+var f=document.getElementById('leadform');if(!f)return;
+var q=new URLSearchParams(location.search),K=['utm_source','utm_medium','utm_campaign'],T={};
+try{var saved=JSON.parse(sessionStorage.getItem('kimaya_utm')||'null');if(saved)T=saved;}catch(e){}
+if(q.get('utm_source')||q.get('utm_medium')||q.get('utm_campaign')){T={};K.forEach(function(k){T[k]=(q.get(k)||'').slice(0,100);});T.land=location.pathname+location.hash;try{sessionStorage.setItem('kimaya_utm',JSON.stringify(T));}catch(e){}}
+if(!T.land)T.land=location.pathname||'/';
+var s=(T.utm_source||'').toLowerCase(),m=(T.utm_medium||'').toLowerCase();
+var src='Website';if(s.indexOf('instagram')>-1||s==='ig')src='Instagram';else if(s.indexOf('whatsapp')>-1)src='WhatsApp';
+var med='Organic';if(/cpc|ppc|paid|ads?$/.test(m))med='Paid ads';else if(m.indexOf('referral')>-1)med='Referral';else if(m.indexOf('whatsapp')>-1)med='WhatsApp';
+function v(id,x){document.getElementById(id).value=x||'';}
+v('f-source',src);v('f-medium',med);v('f-utms',T.utm_source);v('f-utmm',T.utm_medium);v('f-utmc',T.utm_campaign);v('f-land',T.land);
+var msg=document.getElementById('f-msg'),btn=document.getElementById('f-btn');
+f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=document.getElementById('f-name').value.trim(),p=document.getElementById('f-phone').value.trim(),em=document.getElementById('f-email').value.trim();
+  if(!n){msg.textContent='Please tell us your name.';return;}
+  if(!p&&!em){msg.textContent='Please add a phone number or an email so we can reach you.';return;}
+  if(p&&p.replace(/[^0-9]/g,'').length<10){msg.textContent='Please check the phone number.';return;}
+  if(em&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){msg.textContent='Please check the email address.';return;}
+  if(!document.getElementById('f-consent').checked){msg.textContent='Please tick the box to say we may contact you.';return;}
+  var note=document.getElementById('f-note');
+  var fd=new FormData(f);
+  fd.set('Description',(note.value.trim()+(note.value.trim()?'\n\n':'')+'[Consent to be contacted given on website, '+new Date().toISOString().slice(0,16).replace('T',' ')+' UTC]').slice(0,1000));
+  btn.disabled=true;msg.textContent='Sending...';
+  fetch(f.action,{method:'POST',body:fd,mode:'no-cors'}).then(function(){
+    f.reset();msg.textContent='Thank you. A real person from Kimaya will get back to you soon.';btn.textContent='Sent';
+  }).catch(function(){
+    btn.disabled=false;msg.textContent='Sorry, that did not go through. Please call +91 89512 47561 or email hello@kimaya.life.';
+  });
+});
 })();
 </script>
 </body>
