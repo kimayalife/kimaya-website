@@ -53,6 +53,30 @@ a{color:#46583F}a:hover{color:#2F3B2B}
 .nav-links a.pill{align-self:flex-start;margin-top:14px}
 }
 
+
+.wa-top{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;padding:0!important;border-radius:50%;background:#25D366;color:#fff!important;text-decoration:none;flex:none}
+.wa-top svg{color:#fff}
+.wa-top:hover{background:#1FB855}
+.wa-fab{position:fixed;right:20px;bottom:20px;z-index:40;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,0.25);text-decoration:none}
+.wa-fab svg{width:32px;height:32px}
+.wa-fab:hover{background:#1FB855;color:#fff}
+.bbar{display:none}
+@media (max-width:640px){
+.wa-fab{display:none}
+.bbar{display:grid;grid-template-columns:1fr 1.3fr 1.2fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#FAF5EE;border-top:1px solid #E6DFD2;padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.bbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;border-radius:999px;text-decoration:none;font-weight:500;font-size:16px;font-family:'DM Sans',sans-serif;white-space:nowrap}
+.bbar .b1{border:1.5px solid #46583F;color:#46583F}
+.bbar .b2{border:1.5px solid #25D366;color:#1B5E3A;background:#fff}
+.bbar .b2 svg{color:#25D366;width:20px;height:20px}
+.bbar .b3{background:#D9A79A;color:#2F3B2B}
+body{padding-bottom:78px}
+}
+@media (max-width:360px){.bbar{gap:6px;padding-left:8px;padding-right:8px}.bbar a{font-size:15px;gap:4px}.bbar .b2 svg{width:18px;height:18px}}
+
+.wa-m{display:none;margin-left:auto}
+@media (max-width:880px){.wa-m{display:inline-flex}.wa-d{display:none}}
+@media (max-width:640px){header{gap:10px!important}.wa-top{width:44px;height:44px}.burger{width:44px;height:44px}}
+@media (max-width:360px){header > a:first-child span:last-child{letter-spacing:1px!important;font-size:9px!important}header > a:first-child span:first-child{font-size:32px!important}}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -444,7 +468,7 @@ a{color:#46583F}a:hover{color:#2F3B2B}
         <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500">What would you like support with? (optional)<textarea name="Description" id="f-note" rows="3" maxlength="500" style="padding: 14px 16px; border: 1.5px solid #A8B5A0; border-radius: 12px; font-size: 17px; background: #FFFFFF; font-family: 'DM Sans', sans-serif"></textarea></label>
         <label style="display: flex; gap: 10px; align-items: flex-start; font-size: 15px"><input type="checkbox" id="f-consent" style="margin-top: 5px; width: 18px; height: 18px"><span>I agree to be contacted about Kimaya. I have read the <a href="/privacy" target="_blank" rel="noopener">privacy and consent note</a>.</span></label>
         <div id="f-msg" role="status" aria-live="polite" style="font-size: 16px; color: #46583F; font-weight: 500"></div>
-        <button type="submit" id="f-btn" style="align-self: flex-start; background: #D9A79A; color: #2F3B2B; border: 0; padding: 16px 32px; border-radius: 999px; font-weight: 500; font-size: 18px; font-family: 'DM Sans', sans-serif; cursor: pointer">Send</button>
+        <button type="submit" id="f-btn" style="align-self: flex-start; background: #D9A79A; color: #2F3B2B; border: 0; padding: 16px 32px; border-radius: 999px; font-weight: 500; font-size: 18px; font-family: 'DM Sans', sans-serif; cursor: pointer">Request a call back</button>
         <p style="margin: 0; font-size: 14px">In crisis? Please call Tele-MANAS on 14416, free and open at all hours.</p>
       </form>
     </div>
@@ -466,9 +490,9 @@ a{color:#46583F}a:hover{color:#2F3B2B}
     <div style="max-width: 1200px; margin: 32px auto 0; font-size: 14px; color: #E9DFD0">We collect your details only to contact you about Kimaya and never share them without your consent. <a href="/privacy" style="color: #FAF5EE">Read our privacy and consent note</a> &nbsp;·&nbsp; © Kimaya</div>
   </footer>
 
-  <a href="#waitlist" style="position: fixed; right: 20px; bottom: 20px; background: #46583F; color: #FAF5EE; text-decoration: none; padding: 14px 24px; border-radius: 999px; font-weight: 500; box-shadow: 0 6px 20px rgba(47,59,43,0.25)">Talk to us</a>
+  <a class="wa-fab" href="https://wa.me/918951247561?text=Hi%20Kimaya%2C%20I%27d%20like%20to%20talk%20to%20someone." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
 </div>
-
+<div class="bbar" role="navigation" aria-label="Contact"><a class="b1" href="tel:+918951247561">Call</a><a class="b2" href="https://wa.me/918951247561?text=Hi%20Kimaya%2C%20I%27d%20like%20to%20talk%20to%20someone." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp</a><a class="b3" href="#waitlist">Talk to us</a></div>
 <script>
 (function(){
 var S=[

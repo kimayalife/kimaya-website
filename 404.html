@@ -26,6 +26,25 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap">
 <style>
+.wa-top{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;padding:0!important;border-radius:50%;background:#25D366;color:#fff!important;text-decoration:none;flex:none}
+.wa-top svg{color:#fff}
+.wa-top:hover{background:#1FB855}
+.wa-fab{position:fixed;right:20px;bottom:20px;z-index:40;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,0.25);text-decoration:none}
+.wa-fab svg{width:32px;height:32px}
+.wa-fab:hover{background:#1FB855;color:#fff}
+.bbar{display:none}
+@media (max-width:640px){
+.wa-fab{display:none}
+.bbar{display:grid;grid-template-columns:1fr 1.3fr 1.2fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#FAF5EE;border-top:1px solid #E6DFD2;padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.bbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;border-radius:999px;text-decoration:none;font-weight:500;font-size:16px;font-family:'DM Sans',sans-serif;white-space:nowrap}
+.bbar .b1{border:1.5px solid #46583F;color:#46583F}
+.bbar .b2{border:1.5px solid #25D366;color:#1B5E3A;background:#fff}
+.bbar .b2 svg{color:#25D366;width:20px;height:20px}
+.bbar .b3{background:#D9A79A;color:#2F3B2B}
+body{padding-bottom:78px}
+}
+@media (max-width:360px){.bbar{gap:6px;padding-left:8px;padding-right:8px}.bbar a{font-size:15px;gap:4px}.bbar .b2 svg{width:18px;height:18px}}
+
 html{scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;background:#FAF5EE;color:#2F3B2B;font-family:'DM Sans',sans-serif;font-size:18px;line-height:1.6}
@@ -41,7 +60,7 @@ h1,h2,h3{font-weight:500;letter-spacing:-0.5px;color:#46583F;margin:0}
 .pill{white-space:nowrap;background:#D9A79A;color:#2F3B2B!important;padding:12px 22px!important;border-radius:999px;font-weight:500}
 .crumbs{max-width:1200px;margin:0 auto;padding:0 24px 12px;font-size:15px;color:#55634F}
 .crumbs a{color:#55634F}
-.hero{padding:56px 0 64px}
+.hero{padding:48px 0 56px}.heroin{max-width:1100px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1fr;gap:32px;align-items:start}@media (min-width:900px){.heroin{grid-template-columns:1.05fr 1fr;gap:56px}}
 .eyebrow{font-size:13px;letter-spacing:3px;text-transform:uppercase;font-weight:700;color:#55634F;margin-bottom:14px}
 h1{font-size:clamp(34px,6vw,56px);line-height:1.08;letter-spacing:-1.2px}
 .lead{font-size:clamp(19px,2.6vw,23px);margin:18px 0 28px;max-width:640px}
@@ -58,7 +77,7 @@ details{background:#fff;border:1px solid #E6DFD2;border-radius:18px;padding:18px
 summary{cursor:pointer;font-weight:500;color:#46583F;font-size:19px}
 details p{margin:12px 0 0}
 .note{background:#E6EBE1;border-radius:18px;padding:18px 22px;font-size:16px;margin-top:32px}
-.formcard{background:#fff;border:1px solid #E6DFD2;border-radius:28px;padding:clamp(24px,5vw,40px);margin-top:16px}.formcard h2{margin-bottom:8px}.formcard input[type=text],.formcard input[type=tel],.formcard input[type=email]{width:100%}.cta{margin:64px 0 0;background:#46583F;color:#FAF5EE;border-radius:28px;padding:clamp(28px,6vw,48px);text-align:center}
+.formcard{background:#fff;border:1px solid #E6DFD2;border-radius:28px;padding:clamp(22px,5vw,32px);scroll-margin-top:16px}.formcard p.sub{font-size:16px;margin-bottom:18px}.formcard h2{margin-bottom:8px}.formcard input[type=text],.formcard input[type=tel],.formcard input[type=email]{width:100%}.cta{margin:64px 0 0;background:#46583F;color:#FAF5EE;border-radius:28px;padding:clamp(28px,6vw,48px);text-align:center}
 .cta h2{color:#FAF5EE}
 .cta p{max-width:520px;margin:0 auto 22px}
 .cta .btn{display:inline-block}
@@ -67,7 +86,7 @@ details p{margin:12px 0 0}
 .rel a b{display:block;font-weight:500;font-size:20px;color:#46583F;margin-bottom:4px}
 .rel a span{font-size:15px}
 .ft:hover{text-decoration:underline!important}
-@media (max-width:520px){.hnav .opt{display:none}.logo b{font-size:32px}.pill{padding:10px 18px!important}}
+@media (max-width:640px){.hnav .opt,.hnav .pill{display:none}.logo b{font-size:32px}}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 </style>
 </head>
