@@ -55,5 +55,6 @@
   "inner-work"
  ],
  "emergency": false,
- "updated": "2026-12-17"
+ "updated": "2026-12-17",
+ "showOnHome": true
 }
