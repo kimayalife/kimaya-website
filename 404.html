@@ -45,19 +45,34 @@ body{padding-bottom:78px}
 }
 @media (max-width:360px){.bbar{gap:6px;padding-left:8px;padding-right:8px}.bbar a{font-size:15px;gap:4px}.bbar .b2 svg{width:18px;height:18px}}
 
+.kh-top{background:#46583F;color:#FAF5EE;text-align:center;padding:10px 24px;font-size:15px;font-family:'DM Sans',sans-serif;line-height:1.4}
+.kh-top a{color:#FAF5EE!important;font-weight:500}
+.kh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;max-width:1200px;margin:0 auto;padding:20px 24px;font-family:'DM Sans',sans-serif;font-size:17px;line-height:1.6;color:#2F3B2B}
+.kh-logo{display:flex;flex-direction:column;gap:5px;text-decoration:none;line-height:1}
+.kh-logo b{font-weight:700;font-size:40px;letter-spacing:-1px;color:#D6336C}
+.kh-logo i{font-style:normal;font-size:10px;letter-spacing:3.4px;text-transform:uppercase;font-weight:500;color:#6B5560}
+.kh-nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;font-size:16px}
+.kh-nav a{text-decoration:none;color:#2F3B2B;display:inline-block;padding:10px 0}
+.kh-nav a.kh-pill{background:#D9A79A;color:#2F3B2B;padding:12px 22px;border-radius:999px;font-weight:500;white-space:nowrap}
+.kh-burger{display:none;width:48px;height:48px;border-radius:50%;border:1.5px solid #46583F;background:transparent;align-items:center;justify-content:center;cursor:pointer;padding:0;color:#46583F}
+.kh-burger .ic-close{display:none}
+.kh-burger.open .ic-close{display:block}.kh-burger.open .ic-open{display:none}
+@media (max-width:880px){
+.kh-burger{display:inline-flex}
+.kh-nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding-bottom:8px}
+.kh-nav.open{display:flex}
+.kh-nav a:not(.kh-pill){padding:14px 0;border-top:1px solid #E6DFD2;font-size:18px}
+.kh-nav a.kh-pill{align-self:flex-start;margin-top:14px}
+}
+@media (max-width:640px){.kh{gap:10px}.kh-burger{width:44px;height:44px}}
+@media (max-width:360px){.kh-logo i{letter-spacing:1px;font-size:9px}.kh-logo b{font-size:32px}}
+
 html{scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;background:#FAF5EE;color:#2F3B2B;font-family:'DM Sans',sans-serif;font-size:18px;line-height:1.6}
 a{color:#46583F}a:hover{color:#2F3B2B}
 h1,h2,h3{font-weight:500;letter-spacing:-0.5px;color:#46583F;margin:0}
 .wrap{max-width:760px;margin:0 auto;padding:0 24px}
-.hdr{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 24px;max-width:1200px;margin:0 auto}
-.logo{display:flex;flex-direction:column;gap:5px;text-decoration:none;line-height:1}
-.logo b{font-weight:700;font-size:36px;letter-spacing:-1px;color:#D6336C}
-.logo i{font-style:normal;font-size:10px;letter-spacing:3.4px;text-transform:uppercase;font-weight:500;color:#6B5560}
-.hnav{display:flex;align-items:center;gap:20px}
-.hnav a{text-decoration:none;color:#2F3B2B;padding:10px 0}
-.pill{white-space:nowrap;background:#D9A79A;color:#2F3B2B!important;padding:12px 22px!important;border-radius:999px;font-weight:500}
 .crumbs{max-width:1200px;margin:0 auto;padding:0 24px 12px;font-size:15px;color:#55634F}
 .crumbs a{color:#55634F}
 .hero{padding:48px 0 56px}.heroin{max-width:1100px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1fr;gap:32px;align-items:start}@media (min-width:900px){.heroin{grid-template-columns:1.05fr 1fr;gap:56px}}
@@ -86,24 +101,24 @@ details p{margin:12px 0 0}
 .rel a b{display:block;font-weight:500;font-size:20px;color:#46583F;margin-bottom:4px}
 .rel a span{font-size:15px}
 .ft:hover{text-decoration:underline!important}
-@media (max-width:640px){.hnav .opt,.hnav .pill{display:none}.logo b{font-size:32px}}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="hdr"><a class="logo" href="/" aria-label="Kimaya, holistic mental wellness"><b>kimaya.</b><i>holistic mental wellness</i></a><nav class="hnav" aria-label="Main"><a class="opt" href="/#offerings">All services</a><a class="pill" href="/#waitlist">Talk to us</a></nav></header>
+<div class="kh-top">Kimaya is coming to Whitefield, Bengaluru &nbsp;&middot;&nbsp; <a href="/#waitlist">Join the waitlist</a></div>
+<header class="kh"><a class="kh-logo" href="/" aria-label="Kimaya, holistic mental wellness"><b>kimaya.</b><i>holistic mental wellness</i></a><button type="button" class="kh-burger" aria-label="Menu" aria-expanded="false"><svg class="ic-open" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg><svg class="ic-close" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></button><nav class="kh-nav" aria-label="Main"><a href="/#offerings">Services</a><a href="/#concerns">What you may be feeling</a><a href="/blog">Resources</a><a href="/#about">About us</a><a class="kh-pill" href="/#waitlist">Talk to us</a></nav></header><script>(function(){var b=document.querySelector('.kh-burger'),n=document.querySelector('.kh-nav');if(!b||!n)return;function s(o){n.classList.toggle('open',o);b.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');}b.addEventListener('click',function(){s(!n.classList.contains('open'));});n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){s(false);});});})();</script>
 <main><div class="wrap" style="padding:96px 24px;text-align:center"><h1>We couldn't find that page</h1><p class="lead" style="margin:18px auto 28px">It may have moved. You can start again from the home page, or talk to us.</p><div class="btns" style="justify-content:center"><a class="btn" href="/">Go to home page</a><a class="btn2" href="/#waitlist">Talk to us</a></div></div></main>
 <footer id="footer" style="background: #46583F; color: #FAF5EE; padding: 72px 24px 48px">
     <div style="max-width: 1200px; margin: 0 auto 48px; text-align: center; display: flex; flex-direction: column; gap: 12px; align-items: center">
       <div style="font-family: 'DM Sans', sans-serif; font-weight: 500; font-size: clamp(30px, 4.5vw, 46px); line-height: 1.1">You don't need a crisis to begin.</div>
-      <a href="tel:+918951247561" style="color: #FAF5EE; font-size: 22px; font-weight: 500; text-decoration: none">+91 89512 47561</a>
+      <a href="tel:+919334128493" style="color: #FAF5EE; font-size: 22px; font-weight: 500; text-decoration: none">+91 93341 28493</a>
       <a href="mailto:hello@kimaya.life" style="color: #E9DFD0; text-decoration: none">hello@kimaya.life</a>
     </div>
     <div style="max-width: 1200px; margin: 0 auto; padding-top: 40px; border-top: 1px solid #6E7F66; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 36px">
       <div style="display: flex; flex-direction: column; gap: 10px"><a href="/" aria-label="Kimaya home" style="align-self: flex-start; background: #FAF5EE; border-radius: 18px; padding: 16px 20px; display: flex; flex-direction: column; gap: 5px; line-height: 1; text-decoration: none"><span style="font-weight: 700; font-size: 38px; letter-spacing: -1px; color: #D6336C">kimaya.</span><span style="font-size: 10px; letter-spacing: 3.4px; text-transform: uppercase; font-weight: 500; color: #6B5560">holistic mental wellness</span></a><div style="font-size: 15px; color: #E9DFD0">Purva Midtown, FCI Godown Road, Dooravani Nagar, Bengaluru 560016</div></div>
       <nav aria-label="Therapy" style="display: flex; flex-direction: column; font-size: 16px"><div style="font-weight: 700; margin-bottom: 6px">Therapy</div><a class="ft" href="/individual-therapy" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">Individual therapy</a><a class="ft" href="/couples-and-family-therapy" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">Couples and family</a><a class="ft" href="/pregnancy-and-new-parents" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">Pregnancy and new parents</a><a class="ft" href="/child-psychology" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">Child psychology</a><a class="ft" href="/queer-affirmative-therapy" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">Queer-affirmative care</a><a class="ft" href="/young-adults" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">Young adults</a><a class="ft" href="/work-stress-and-burnout" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">Work stress and burnout</a><a class="ft" href="/loneliness" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">Loneliness</a></nav>
       <nav aria-label="Inner work and expressive therapies" style="display: flex; flex-direction: column; font-size: 16px"><div style="font-weight: 700; margin-bottom: 6px">Beyond talk therapy</div><a class="ft" href="/art-and-sound" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">Art and sound</a><a class="ft" href="/inner-work" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">Inner work</a></nav>
-      <nav aria-label="About Kimaya" style="display: flex; flex-direction: column; font-size: 16px"><div style="font-weight: 700; margin-bottom: 6px">Kimaya</div><a class="ft" href="/#about" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">About us</a><a class="ft" href="/#resources" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">Resources</a><a class="ft" href="/#waitlist" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">Join the waitlist</a><a class="ft" href="/privacy" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">Privacy and consent</a></nav>
+      <nav aria-label="About Kimaya" style="display: flex; flex-direction: column; font-size: 16px"><div style="font-weight: 700; margin-bottom: 6px">Kimaya</div><a class="ft" href="/#about" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">About us</a><a class="ft" href="/blog" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">Blog and resources</a><a class="ft" href="/#waitlist" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">Join the waitlist</a><a class="ft" href="/privacy" style="color:#FAF5EE;text-decoration:none;display:inline-block;padding:5px 0">Privacy and consent</a></nav>
       <div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #E9DFD0"><div style="font-weight: 700; color: #FAF5EE">If you need urgent help</div><div>If you or someone you know is in immediate danger, please contact local emergency services. For mental health support in India, you can call Tele-MANAS at 14416.</div></div>
     </div>
     <div style="max-width: 1200px; margin: 32px auto 0; font-size: 14px; color: #E9DFD0">We collect your details only to contact you about Kimaya and never share them without your consent. <a href="/privacy" style="color: #FAF5EE">Read our privacy and consent note</a> &nbsp;·&nbsp; © Kimaya</div>
